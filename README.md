@@ -2,7 +2,9 @@
 
 **Spatial intelligence · Applied AI · Toronto, Canada**
 
-I work in pipeline integrity, where I use Python, SQL and geospatial analysis to bring together pipeline records, check data quality and support risk assessments. I also build tools that use open data to explore how cities grow and how people move through them.
+My professional background is in pipeline integrity, geospatial analytics and data engineering. I work with complex infrastructure datasets, develop automated data pipelines and support risk-based decision-making.
+
+Outside work, I explore the intersection of AI and geospatial intelligence through urban digital twins, Earth observation, infrastructure monitoring and interactive simulations.
 
 [Explore Living Toronto](https://living-toronto.onrender.com) · [Open ASTER Toronto](https://kvishal1012.github.io/toronto_network_analysis/)
 
