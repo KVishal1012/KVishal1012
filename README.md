@@ -6,7 +6,7 @@ My professional background is in pipeline integrity, geospatial analytics and da
 
 Outside work, I explore the intersection of AI and geospatial intelligence through urban digital twins, Earth observation, infrastructure monitoring and interactive simulations.
 
-[Explore Living Toronto](https://living-toronto.onrender.com) · [Open ASTER Toronto](https://kvishal1012.github.io/toronto_network_analysis/)
+[Portfolio](https://kv1012.vercel.app/) · [GeoQA Agent](https://github.com/KVishal1012/GeoQAAgent) · [Explore Living Toronto](https://living-toronto.onrender.com) · [Open ASTER Toronto](https://kvishal1012.github.io/toronto_network_analysis/) · [ASTER Chennai](https://github.com/KVishal1012/aster-chennai)
 
 [![Living Toronto showing the CN Tower and Inner Harbour at golden hour](https://raw.githubusercontent.com/KVishal1012/living-toronto/main/docs/media/toronto/skyline.jpg)](https://github.com/KVishal1012/living-toronto)
 
@@ -25,7 +25,7 @@ Outside work, I explore the intersection of AI and geospatial intelligence throu
 | [Toronto](https://github.com/KVishal1012/toronto_network_analysis) | Where is housing proposed near scheduled transit? Compare development records with transit schedules, building heights and energy data. |
 | [Chennai](https://github.com/KVishal1012/aster-chennai) | Who lives within reach of public transit? Compare population coverage across bus, metro and suburban rail networks. |
 
-## Field experiments
+## Applied AI in the field
 
 [Field Whisperer](https://github.com/KVishal1012/LiveYieldFieldWhisperer) explores how a farmer could investigate crop symptoms in plain language. The prototype uses sample field data so the workflow is repeatable.
 
