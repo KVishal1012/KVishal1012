@@ -8,12 +8,12 @@ Outside work, I explore the intersection of AI and geospatial intelligence throu
 
 ## Selected projects
 
-| Project | What you can explore | Demo |
+| Project | What I built | Demo |
 |---|---|---|
-| [ASTER Toronto](https://github.com/KVishal1012/toronto_network_analysis) | Compare proposed housing with scheduled transit. See which records could be mapped. | [Open the map](https://kvishal1012.github.io/toronto_network_analysis/) |
-| [GeoQA Agent](https://github.com/KVishal1012/GeoQAAgent) | Trace a spatial quality score back to the geometry checks behind it. | [Read the sample report](https://github.com/KVishal1012/GeoQAAgent/blob/V3.0/demo/output/qa_report.md) |
-| [ASTER Chennai · Arugil](https://github.com/KVishal1012/aster-chennai) | Compare transit access across Chennai’s 200 wards using population and service schedules. | [Explore Chennai](https://kvishal1012.github.io/aster-chennai/) |
-| [Living Toronto](https://github.com/KVishal1012/living-toronto) | Follow vehicles through a 3D city and inspect the age of each observation. | [Open the city](https://living-toronto.onrender.com/) |
+| [ASTER Toronto](https://github.com/KVishal1012/toronto_network_analysis) | A housing and transit map that keeps proposals without coordinates in the audit. The citywide snapshot covers 2,391 records. | [Open the map](https://kvishal1012.github.io/toronto_network_analysis/) |
+| [GeoQA Agent](https://github.com/KVishal1012/GeoQAAgent) | Spatial checks that explain why a dataset scoring 87/100 still needs a reviewer to inspect a duplicate geometry. | [Read the sample report](https://github.com/KVishal1012/GeoQAAgent/blob/V3.0/demo/output/qa_report.md) |
+| [ASTER Chennai · Arugil](https://github.com/KVishal1012/aster-chennai) | A transit explorer that compares land coverage with the estimated share of residents near frequent service across 200 city wards. | [Explore Chennai](https://kvishal1012.github.io/aster-chennai/) |
+| [Living Toronto](https://github.com/KVishal1012/living-toronto) | A 3D city where you can follow a streetcar, see where its position came from and check when it was last updated. | [Open the city](https://living-toronto.onrender.com/) |
 
 [![Toronto skyline and Inner Harbour in Living Toronto](https://raw.githubusercontent.com/KVishal1012/living-toronto/main/docs/media/toronto/skyline.jpg)](https://living-toronto.onrender.com/)
 
